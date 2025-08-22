@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Inscrição</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Formulário de Inscrição</h2>
+
+    <form action="" method="post" enctype="multipart/form-data">
+    
+     <fieldset>
+        <legend>🔹Dados Pessoais</legend>
+        <label for="Nome">Nome Completo:</label>
+        <input type="text"id= "nome" nome ="nome" required> <br> <br>
+
+        <label for="email">E-mail:</label>
+        <input type="email"id= "email" nome="email" required> <br><br>
+
+        <label for="Senha">Senha de acesso:</label>
+        <input type="password"id="senha" nome="senha" minlength="6"> <br><br>
+
+        <label for="Idade">Idade:</label>
+        <input type="number" id="idade" nome="idade" min="15" max="60" required> <br><br>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>🔹 Preferências</legend>
+        <ul>
+            <li>Escolha de gênero:</li>
+        </ul>
+        <input type="radio" id="Masculino" name="genero" value="Masculino">
+        <label for="radio">Masculino</label>
+
+        <input type="radio" id="Feminino" name="genero" value="Feminino">
+        <label for="radio">Feminino</label>
+
+        <input type="radio" id="Outros" name="genero" value="Outros">
+        <label for="radio">Outros</label> <br>
+         
+        <ul>
+            <li>Áreas de interesse no evento</li>
+        </ul>
+        
+        <input type="checkbox" id="Programação" value="Programação">
+        <label for="checkbox">Programação</label>
+        <input type="checkbox" id="Redes" value="Redes">
+        <label for="checkbox">Redes</label>
+        <input type="checkbox" id="Inteligência Artificial" value="Inteligência Artificial">
+        <label for="checkbox">Inteligência Artificial</label>
+        <input type="checkbox" id="Segurança da Informação" value="Segurança da Informação">
+        <label for="checkbox">Segurança da Informação</label> <br><br>
+
+        <label for="Cidade">Cidade: </label>
+        <select name="Cidade" id="Cidade" required>
+        <option value="" disabled selected hidden>Selecione</option>
+        <option value="Niteói">Niterói</option>
+        <option value="São Gonçalo">São Gonçalo</option>
+        <option value="Maricá">Maricá</option>
+        </select>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>🔹 Outras informações</legend>
+        <label for="foto">Foto de perfil</label>
+        <input type="file" id="foto" accept="jpg, png, jpeg "> <br><br>
+        <label for="textarea">Mensagem para os organizadores</label> <br><br>
+        <textarea name="mensagem" id="mensagem" rows="5" cols="40"></textarea>
+
+    </fieldset> <br><br>
+    
+    <button type="submit">Enviar inscrição</button>
+    <button type="reset">Limpar dados</button>
+    </form>
+</body>
+</html>
